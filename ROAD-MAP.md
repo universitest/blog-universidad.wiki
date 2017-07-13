@@ -1,3 +1,3 @@
-![GO](http://imgur.com/a/ladwM)GOGO :dagger:  :+1:
+![](//i.imgur.com/Wf1otkS.jpg)
 
- ![A realizar](http://imgur.com/a/ladwM)
+
